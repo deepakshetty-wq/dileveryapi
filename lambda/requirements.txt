@@ -1,0 +1,3 @@
+# deliveryapi/lambda/requirements.txt
+psycopg2-binary
+python-dateutil
